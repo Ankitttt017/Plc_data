@@ -1,0 +1,27 @@
+{
+  "name": "plc-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "plc-server.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "npm run "
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "vite": "^5.0.0"
+  }
+}
